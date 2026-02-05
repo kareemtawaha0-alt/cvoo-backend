@@ -3,3 +3,14 @@
 ## 📌 Project Overview
 This project is a Flutter & JavaScript full-stack app with MongoDB Atlas as the database. 
 Frontend is hosted on Netlify, backend is hosted on Render.
+## 🧱 Architecture
+
+```
+Flutter App
+    |
+Netlify (Frontend Hosting)
+    |
+Backend API (Node.js - Render)
+    |
+MongoDB Atlas (Cloud Database)
+```
