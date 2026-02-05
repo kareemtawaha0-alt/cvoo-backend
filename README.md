@@ -28,3 +28,7 @@ MongoDB Atlas (Cloud Database)
 
 ### Database
 - MongoDB Atlas (Free Tier)
+## 🚀 Live Demo
+
+- Frontend (Netlify): https://cv-cvoo.netlify.app/
+- Backend API (Render): https://cvoo-backend.onrender.com
