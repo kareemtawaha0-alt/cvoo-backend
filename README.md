@@ -14,3 +14,17 @@ Backend API (Node.js - Render)
     |
 MongoDB Atlas (Cloud Database)
 ```
+## 🛠 Tech Stack
+
+### Frontend
+- Flutter
+- JavaScript
+- Hosted on Netlify
+
+### Backend
+- Node.js
+- Express.js
+- Hosted on Render
+
+### Database
+- MongoDB Atlas (Free Tier)
